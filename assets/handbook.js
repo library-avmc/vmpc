@@ -1,0 +1,1 @@
+$('hb').innerHTML=AVMC_SITE.handbooks.map(function(h){return '<article class="card"><h2>'+esc(h.title)+'</h2><p>'+esc(h.desc)+'</p><a class="more" href="'+esc(h.link)+'" target="_blank" rel="noopener">Open handbook</a></article>'}).join('');

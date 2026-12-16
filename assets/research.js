@@ -1,0 +1,1 @@
+$('lp').innerHTML=window.AVMC_SITE.newsletter.map(function(n){return '<tr><td>'+(n.link?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+esc(n.issue)+'</a>':esc(n.issue))+'</td><td>'+esc(n.week)+'</td><td>'+esc(n.covers)+'</td></tr>'}).join('');
